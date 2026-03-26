@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krish portfolio website showcasing skills, projects, experience, and contact details.">
+  <title>Krish | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <nav class="nav container">
+        <a class="brand" href="#home">
+          <span class="brand-mark">K</span>
+          <span class="brand-text">Radha Krishnan R Portfolio</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-toggle__sun">Light</span>
+            <span class="theme-toggle__moon">Dark</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Creative Developer | Brand Builder | Problem Solver</p>
+            <h1>Building memorable digital experiences with clean code and confident visuals.</h1>
+            <p class="hero-text">
+              I design and develop polished web experiences that blend motion, performance,
+              and thoughtful branding. This portfolio highlights the work, skills, and systems
+              I use to turn ideas into engaging products.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">View Projects</a>
+              <a class="button button-secondary" href="assets/resume/resume.pdf" download>Download Resume</a>
+            </div>
+          </div>
+
+          <div class="hero-card reveal">
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years crafting interfaces</span>
+            </div>
+            <div class="stat-card stat-card--accent">
+              <span class="stat-number">12</span>
+              <span class="stat-label">Projects delivered end-to-end</span>
+            </div>
+            <div class="hero-badge">Available for freelance and full-time roles</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Designer-minded development with a focus on clarity, motion, and trust.</h2>
+          </div>
+
+          <div class="about-grid">
+            <article class="panel reveal">
+              <h3>Who I Am</h3>
+              <p>
+                I am a web developer who enjoys shaping cohesive brand experiences across layout,
+                interaction, and content. My approach balances aesthetic direction with maintainable,
+                reusable front-end components and dependable backend logic.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>What I Bring</h3>
+              <p>
+                Strong fundamentals in HTML, CSS, JavaScript, PHP, and database-driven workflows,
+                paired with an eye for storytelling, smooth user journeys, and practical delivery.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>How I Work</h3>
+              <p>
+                I move from concept to shipped product with reusable systems, responsive design,
+                animation details, and backend handling that supports real-world contact and content flows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Capabilities across interface design, development, and backend integration.</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="panel reveal">
+              <h3>Frontend</h3>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+                <li>Animations</li>
+                <li>Accessibility</li>
+              </ul>
+            </article>
+            <article class="panel reveal">
+              <h3>Branding & UI</h3>
+              <ul class="tag-list">
+                <li>Visual Identity</li>
+                <li>Color Systems</li>
+                <li>Component Design</li>
+                <li>Typography</li>
+                <li>Layout Direction</li>
+                <li>Interaction Design</li>
+              </ul>
+            </article>
+            <article class="panel reveal">
+              <h3>Backend</h3>
+              <ul class="tag-list">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>PDO</li>
+                <li>Form Processing</li>
+                <li>Email Handling</li>
+                <li>Data Storage</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work with reusable patterns and category-based filtering.</h2>
+          </div>
+
+          <div class="filters reveal" role="tablist" aria-label="Project categories">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="branding">Branding</button>
+            <button class="filter-button" type="button" data-filter="frontend">Frontend</button>
+            <button class="filter-button" type="button" data-filter="backend">Backend</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card reveal" data-category="branding frontend">
+              <span class="project-type">Branding + Frontend</span>
+              <h3>Studio Nova</h3>
+              <p>A premium landing page with identity-led visuals, layered gradients, and animated storytelling blocks.</p>
+            </article>
+            <article class="project-card reveal" data-category="frontend">
+              <span class="project-type">Frontend</span>
+              <h3>Pulse Dashboard</h3>
+              <p>A responsive dashboard prototype featuring reusable card components, chart containers, and compact navigation patterns.</p>
+            </article>
+            <article class="project-card reveal" data-category="backend frontend">
+              <span class="project-type">Full Stack</span>
+              <h3>Client Inquiry Portal</h3>
+              <p>A contact-led site with PHP form validation, database persistence, and clean UX feedback for incoming leads.</p>
+            </article>
+            <article class="project-card reveal" data-category="branding">
+              <span class="project-type">Branding</span>
+              <h3>Verdant Coffee</h3>
+              <p>A lifestyle microsite focused on visual consistency, product storytelling, and warm editorial presentation.</p>
+            </article>
+            <article class="project-card reveal" data-category="backend">
+              <span class="project-type">Backend</span>
+              <h3>Lead Capture System</h3>
+              <p>A PHP and MySQL workflow to collect, review, and route contact form entries from a marketing website.</p>
+            </article>
+            <article class="project-card reveal" data-category="frontend backend">
+              <span class="project-type">Frontend + Backend</span>
+              <h3>Portfolio CMS Starter</h3>
+              <p>A lightweight content management starter with editable project sections and database-backed contact submissions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="resume">
+        <div class="container resume-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Resume</p>
+            <h2>Experience, education, and strengths packaged for quick review.</h2>
+          </div>
+
+          <div class="resume-grid">
+            <article class="panel reveal">
+              <h3>Experience</h3>
+              <p>Frontend Developer, Freelance</p>
+              <p>Designed and built branded websites, portfolios, and marketing pages with animation, responsiveness, and maintainable code structure.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>Education</h3>
+              <p>Bachelor's Degree in Computer Science</p>
+              <p>Focused on software engineering, database systems, and web technologies with hands-on project experience.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>Highlights</h3>
+              <p>Reusable CSS systems, polished interactions, PHP integrations, and user-centered project delivery.</p>
+              <a class="button button-primary" href="assets/resume/resume.pdf" download>Download Resume</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let's build something thoughtful and effective together.</h2>
+            <p>Use the form to send a message. The PHP backend can email the submission and store it in your database.</p>
+          </div>
+
+          <form class="contact-form panel reveal" action="php/contact.php" method="post">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Subject</span>
+              <input type="text" name="subject" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
